@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Black Buck's Cafe — Brewed with Passion</title>
+  <meta name="description" content="Black Buck's Cafe – Premium café in Moshi, Pimpri-Chinchwad. Fresh coffee, delicious food, cozy ambience." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-cup">
+        <div class="loader-steam"><span></span><span></span><span></span></div>
+        <div class="cup-body"></div>
+        <div class="cup-saucer"></div>
+      </div>
+      <p class="loader-text">Black Buck's Cafe</p>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main Navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Black Buck's Cafe Home">
+        <span class="logo-icon">☕</span>
+        <span class="logo-text">Black Buck's<em>Cafe</em></span>
+      </a>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a href="#contact" class="nav-cta">Reserve a Table</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home" aria-label="Hero">
+    <div class="hero-bg parallax-bg" style="background-image:url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1920&q=80')"></div>
+    <div class="hero-overlay"></div>
+
+    <!-- Floating coffee beans -->
+    <div class="beans-container" aria-hidden="true">
+      <div class="bean bean-1">🫘</div>
+      <div class="bean bean-2">🫘</div>
+      <div class="bean bean-3">🫘</div>
+      <div class="bean bean-4">🫘</div>
+      <div class="bean bean-5">🫘</div>
+    </div>
+
+    <div class="hero-content">
+      <span class="hero-eyebrow reveal-up">Est. in Moshi, Maharashtra</span>
+      <h1 class="hero-headline reveal-up">Brewed with<br /><em>Passion.</em><br />Served with Love.</h1>
+      <p class="hero-sub reveal-up">A sanctuary for coffee lovers and food enthusiasts. Every cup tells a story, every bite creates a memory.</p>
+      <div class="hero-buttons reveal-up">
+        <a href="#menu" class="btn btn-gold ripple">Explore Menu</a>
+        <a href="#visit" class="btn btn-outline ripple">Visit Us</a>
+      </div>
+      <div class="hero-stats reveal-up">
+        <div class="stat"><span class="stat-num" data-count="48">0</span><span class="stat-label">Google Reviews</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">3.9</span><span class="stat-label">Star Rating</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-count="50">0</span><span class="stat-label">+ Menu Items</span></div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Steam divider -->
+  <div class="section-divider" aria-hidden="true">
+    <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="#1a0e0a"/></svg>
+  </div>
+
+  <!-- About Section -->
+  <section class="about section" id="about" aria-label="About Us">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img-main reveal-left">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=700&q=80" alt="Cozy cafe interior with warm lighting" loading="lazy" />
+          </div>
+          <div class="about-img-float reveal-left delay-2">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&q=80" alt="Barista crafting a cappuccino" loading="lazy" />
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <span class="section-eyebrow">Our Story</span>
+          <h2 class="section-title">More than a café,<br /><em>it's a feeling.</em></h2>
+          <p class="about-text">Nestled in the heart of Moshi, Black Buck's Cafe was born from a deep love for exceptional coffee and heartfelt hospitality. We believe every visit should feel like coming home — warm, familiar, and delightful.</p>
+          <div class="about-pillars">
+            <div class="pillar">
+              <span class="pillar-icon">☕</span>
+              <div><strong>Fresh Coffee</strong><p>Sourced from the finest estates, brewed to perfection.</p></div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon">🍽</span>
+              <div><strong>Delicious Food</strong><p>Crafted daily with fresh, seasonal ingredients.</p></div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon">🛋</span>
+              <div><strong>Cozy Ambience</strong><p>A space designed for comfort, conversation, and creativity.</p></div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon">🤝</span>
+              <div><strong>Friendly Service</strong><p>Every guest is treated like a regular from day one.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="menu section" id="menu" aria-label="Featured Menu">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">What We Serve</span>
+        <h2 class="section-title">Featured <em>Menu</em></h2>
+        <p class="section-subtitle">Handpicked favourites that keep our guests coming back.</p>
+      </div>
+      <div class="menu-tabs reveal-up" role="tablist" aria-label="Menu categories">
+        <button class="tab-btn active" data-tab="coffee" role="tab" aria-selected="true">☕ Coffee</button>
+        <button class="tab-btn" data-tab="burgers" role="tab" aria-selected="false">🍔 Burgers</button>
+        <button class="tab-btn" data-tab="pizza" role="tab" aria-selected="false">🍕 Pizza</button>
+        <button class="tab-btn" data-tab="sandwiches" role="tab" aria-selected="false">🥪 Sandwiches</button>
+        <button class="tab-btn" data-tab="snacks" role="tab" aria-selected="false">🍟 Snacks</button>
+        <button class="tab-btn" data-tab="beverages" role="tab" aria-selected="false">🥤 Cold Drinks</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <!-- populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="why-us section" id="why-us" aria-label="Why Choose Us">
+    <div class="why-us-bg parallax-bg" style="background-image:url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1920&q=80')"></div>
+    <div class="why-us-overlay"></div>
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow" style="color:var(--gold)">Our Promise</span>
+        <h2 class="section-title" style="color:var(--cream)">Why Choose <em>Black Buck's?</em></h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal-up" style="--delay:0s"><span class="feature-icon">🌿</span><h3>Fresh Ingredients</h3><p>We source locally and seasonally — you taste the difference.</p></div>
+        <div class="feature-card reveal-up" style="--delay:0.1s"><span class="feature-icon">☕</span><h3>Premium Beans</h3><p>Single-origin and blended coffees roasted to our spec.</p></div>
+        <div class="feature-card reveal-up" style="--delay:0.2s"><span class="feature-icon">🛋</span><h3>Comfortable Seating</h3><p>Thoughtfully designed spaces for work, dates, and catch-ups.</p></div>
+        <div class="feature-card reveal-up" style="--delay:0.3s"><span class="feature-icon">⚡</span><h3>Fast Service</h3><p>We respect your time without rushing your experience.</p></div>
+        <div class="feature-card reveal-up" style="--delay:0.4s"><span class="feature-icon">📶</span><h3>Free WiFi</h3><p>High-speed internet so you can work, stream, or scroll.</p></div>
+        <div class="feature-card reveal-up" style="--delay:0.5s"><span class="feature-icon">👨‍👩‍👧</span><h3>Family Friendly</h3><p>A welcoming space for all ages, every time of day.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats section" aria-label="Statistics">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card reveal-up"><span class="big-num" data-count="48">0</span><span class="big-label">Happy Reviewers</span></div>
+        <div class="stat-card reveal-up delay-1"><span class="big-num" data-count="50">0</span><span class="big-label">Menu Items</span></div>
+        <div class="stat-card reveal-up delay-2"><span class="big-num" data-count="100">0</span><span class="big-label">Cups Daily</span></div>
+        <div class="stat-card reveal-up delay-3"><span class="big-num" data-count="3">0</span><span class="big-label">Years of Love</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery section" id="gallery" aria-label="Photo Gallery">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">Moments at Black Buck's</span>
+        <h2 class="section-title">Our <em>Gallery</em></h2>
+      </div>
+      <div class="gallery-grid reveal-up">
+        <div class="gallery-item tall" tabindex="0" aria-label="Cafe interior with moody lighting">
+          <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600&q=80" alt="Cafe interior with warm moody lighting" loading="lazy" />
+          <div class="gallery-overlay"><span>Cafe Interior</span></div>
+        </div>
+        <div class="gallery-item" tabindex="0" aria-label="Cappuccino with latte art">
+          <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?w=600&q=80" alt="Beautiful cappuccino with latte art" loading="lazy" />
+          <div class="gallery-overlay"><span>Cappuccino Art</span></div>
+        </div>
+        <div class="gallery-item" tabindex="0" aria-label="Freshly baked pastries">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=80" alt="Freshly baked pastries and croissants" loading="lazy" />
+          <div class="gallery-overlay"><span>Fresh Pastries</span></div>
+        </div>
+        <div class="gallery-item wide" tabindex="0" aria-label="Burger with fries">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&q=80" alt="Gourmet burger with crispy fries" loading="lazy" />
+          <div class="gallery-overlay"><span>Signature Burger</span></div>
+        </div>
+        <div class="gallery-item" tabindex="0" aria-label="Cold beverages on table">
+          <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=600&q=80" alt="Colorful cold beverages" loading="lazy" />
+          <div class="gallery-overlay"><span>Cold Beverages</span></div>
+        </div>
+        <div class="gallery-item tall" tabindex="0" aria-label="Barista at work">
+          <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=600&q=80" alt="Skilled barista crafting espresso" loading="lazy" />
+          <div class="gallery-overlay"><span>Our Baristas</span></div>
+        </div>
+        <div class="gallery-item" tabindex="0" aria-label="Pizza fresh from oven">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&q=80" alt="Wood-fired pizza fresh from the oven" loading="lazy" />
+          <div class="gallery-overlay"><span>Fresh Pizza</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instagram Feed Section -->
+  <section class="insta section" aria-label="Instagram Feed">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">Follow Our Story</span>
+        <h2 class="section-title"><em>@blackbuckscafe</em></h2>
+      </div>
+      <div class="insta-grid reveal-up">
+        <div class="insta-item" tabindex="0"><img src="https://images.unsplash.com/photo-1481833761820-0509d3217039?w=400&q=80" alt="Coffee flat lay" loading="lazy" /><div class="insta-hover"><span>❤ 124</span><span>💬 18</span></div></div>
+        <div class="insta-item" tabindex="0"><img src="https://images.unsplash.com/photo-1506619216599-9d16d0903dfd?w=400&q=80" alt="Espresso shot" loading="lazy" /><div class="insta-hover"><span>❤ 98</span><span>💬 12</span></div></div>
+        <div class="insta-item" tabindex="0"><img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=400&q=80" alt="Cafe snacks platter" loading="lazy" /><div class="insta-hover"><span>❤ 211</span><span>💬 31</span></div></div>
+        <div class="insta-item" tabindex="0"><img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=400&q=80" alt="French toast" loading="lazy" /><div class="insta-hover"><span>❤ 176</span><span>💬 22</span></div></div>
+        <div class="insta-item" tabindex="0"><img src="https://images.unsplash.com/photo-1517093157656-b9eccef91cb1?w=400&q=80" alt="Pancakes with syrup" loading="lazy" /><div class="insta-hover"><span>❤ 89</span><span>💬 9</span></div></div>
+        <div class="insta-item" tabindex="0"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400&q=80" alt="Iced coffee drinks" loading="lazy" /><div class="insta-hover"><span>❤ 143</span><span>💬 27</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="reviews section" id="reviews" aria-label="Customer Reviews">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">What People Say</span>
+        <h2 class="section-title">Guest <em>Reviews</em></h2>
+        <div class="overall-rating">
+          <span class="stars">⭐⭐⭐⭐☆</span>
+          <strong>3.9 / 5</strong>
+          <span>— 48 Google Reviews</span>
+        </div>
+      </div>
+      <div class="reviews-track-wrap reveal-up">
+        <div class="reviews-track" id="reviewsTrack">
+          <!-- cards duplicated in JS for infinite scroll -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq section" aria-label="Frequently Asked Questions">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">Got Questions?</span>
+        <h2 class="section-title"><em>FAQ</em></h2>
+      </div>
+      <div class="faq-list reveal-up">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Do you take table reservations?<span class="faq-arrow">↓</span></button>
+          <div class="faq-a"><p>Yes! You can reserve a table through our contact form below or call us directly. Walk-ins are also welcome subject to availability.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Is there free parking available?<span class="faq-arrow">↓</span></button>
+          <div class="faq-a"><p>We have ample street parking around our Tupe Vasti location, and a small designated parking area adjacent to the café.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Do you offer vegan or vegetarian options?<span class="faq-arrow">↓</span></button>
+          <div class="faq-a"><p>Absolutely. Our menu features a wide range of vegetarian items, and we can accommodate vegan requests — just ask your server.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Can I host a private event here?<span class="faq-arrow">↓</span></button>
+          <div class="faq-a"><p>We'd love to host you. Reach out via the contact form for private event inquiries, and we'll tailor a package for your occasion.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Is there WiFi available for customers?<span class="faq-arrow">↓</span></button>
+          <div class="faq-a"><p>Yes — complimentary high-speed WiFi is available throughout the café. Just ask our staff for the password.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit / Contact Info -->
+  <section class="visit section" id="visit" aria-label="Visit Us">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">Find Us</span>
+        <h2 class="section-title">Visit <em>Black Buck's</em></h2>
+      </div>
+      <div class="visit-grid">
+        <div class="visit-info reveal-left">
+          <div class="info-card">
+            <span class="info-icon">📍</span>
+            <div>
+              <h4>Address</h4>
+              <p>BLOCK-A, GANGA SAMRUDDHI-1,<br />Tupe Vasti, Moshi,<br />Pimpri-Chinchwad, Maharashtra 411070</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-icon">🕐</span>
+            <div>
+              <h4>Opening Hours</h4>
+              <p>Mon – Fri: 8:00 AM – 10:00 PM<br />Sat – Sun: 9:00 AM – 11:00 PM</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-icon">📞</span>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 XXXXX XXXXX</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-icon">✉️</span>
+            <div>
+              <h4>Email</h4>
+              <p>hello@blackbuckscafe.in</p>
+            </div>
+          </div>
+        </div>
+        <div class="visit-map reveal-right">
+          <div class="map-placeholder" aria-label="Map placeholder">
+            <div class="map-inner">
+              <span class="map-pin">📍</span>
+              <p><strong>Black Buck's Cafe</strong></p>
+              <p>Tupe Vasti, Moshi</p>
+              <a href="https://maps.google.com/?q=BLOCK-A+GANGA+SAMRUDDHI-1+Tupe+Vasti+Moshi+Pimpri-Chinchwad+Maharashtra+411070" target="_blank" rel="noopener" class="btn btn-gold ripple" style="margin-top:1rem;font-size:.85rem;">Open in Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact section" id="contact" aria-label="Contact and Reservations">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-text reveal-left">
+          <span class="section-eyebrow">Get in Touch</span>
+          <h2 class="section-title">Reserve a <em>Table</em></h2>
+          <p>Planning a visit, a special occasion, or just want to say hello? We'd love to hear from you.</p>
+          <div class="social-links" aria-label="Social media links">
+            <a href="#" aria-label="Instagram" class="social-icon">📸</a>
+            <a href="#" aria-label="Facebook" class="social-icon">📘</a>
+            <a href="#" aria-label="WhatsApp" class="social-icon">💬</a>
+          </div>
+        </div>
+        <div class="contact-form reveal-right">
+          <div class="form-group">
+            <input type="text" id="name" name="name" placeholder=" " autocomplete="name" />
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" name="email" placeholder=" " autocomplete="email" />
+            <label for="email">Email Address</label>
+          </div>
+          <div class="form-group">
+            <input type="tel" id="phone" name="phone" placeholder=" " autocomplete="tel" />
+            <label for="phone">Phone Number</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="message" rows="4" placeholder=" "></textarea>
+            <label for="message">Your Message</label>
+          </div>
+          <button class="btn btn-gold ripple submit-btn" type="button" id="submitBtn">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-loader" aria-hidden="true"></span>
+          </button>
+          <p class="form-success" id="formSuccess" aria-live="polite">✓ Message sent! We'll get back to you soon.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter section" aria-label="Newsletter signup">
+    <div class="container">
+      <div class="newsletter-wrap reveal-up">
+        <div>
+          <h3>Stay in the loop ☕</h3>
+          <p>New menu items, events, and exclusive offers — right to your inbox.</p>
+        </div>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Your email address" aria-label="Email address for newsletter" />
+          <button class="btn btn-gold ripple">Subscribe</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo" aria-label="Black Buck's Cafe">
+            <span class="logo-icon">☕</span>
+            <span class="logo-text">Black Buck's<em>Cafe</em></span>
+          </a>
+          <p>A premium café experience in the heart of Moshi. Brewed with passion, served with love.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul role="list">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-hours">
+          <h4>Hours</h4>
+          <p>Mon – Fri: 8am – 10pm</p>
+          <p>Sat – Sun: 9am – 11pm</p>
+          <div class="social-links" style="margin-top:1rem;" aria-label="Footer social links">
+            <a href="#" aria-label="Instagram" class="social-icon">📸</a>
+            <a href="#" aria-label="Facebook" class="social-icon">📘</a>
+            <a href="#" aria-label="WhatsApp" class="social-icon">💬</a>
+          </div>
+        </div>
+        <div class="footer-address">
+          <h4>Find Us</h4>
+          <p>BLOCK-A, GANGA SAMRUDDHI-1,<br />Tupe Vasti, Moshi,<br />Pimpri-Chinchwad – 411070</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Black Buck's Cafe. All rights reserved. Made with ☕ & ❤</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
